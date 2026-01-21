@@ -1,0 +1,15 @@
+{
+  "name": "company-ledger-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "sqlite3": "^5.1.7",
+    "better-sqlite3": "^9.4.0",
+    "dotenv": "^16.4.5"
+  }
+}
