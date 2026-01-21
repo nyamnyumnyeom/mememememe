@@ -1,0 +1,17 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.7.0
+2 info using node@v22.22.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/container/.npmrc
+5 silly config load:file:/usr/local/etc/npmrc
+6 verbose title npm run start
+7 verbose argv "run" "start"
+8 verbose logfile logs-max:10 dir:/home/container/.npm/_logs/2026-01-21T16_49_45_591Z-
+9 verbose logfile /home/container/.npm/_logs/2026-01-21T16_49_45_591Z-debug-0.log
+10 silly logfile done cleaning log files
+11 verbose cwd /home/container
+12 verbose os Linux 6.8.0-88-generic
+13 verbose node v22.22.0
+14 verbose npm  v11.7.0
+15 verbose exit 1
+16 verbose code 1
